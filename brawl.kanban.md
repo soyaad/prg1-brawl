@@ -14,11 +14,6 @@ planering.md: ditt spel, planen och dina kort. Lägg in korten här. Visa lärar
 <!-- priority: critical -->
 <!-- source: planering.md:1 -->
 
-#### Krav: kampen
-<!-- id: task-1793100000003-3 -->
-båda slår med slumpad skada tills någon har noll HP, i en while med and. En besegrad slår inte tillbaka. Vinnaren skrivs ut. Dela upp det
-<!-- priority: high -->
-
 #### Krav: readme och faserna
 <!-- id: task-1793100000006-6 -->
 rubrikerna längst ner i readme.md. faser.md fylls i längs vägen och blir klar sist
@@ -48,4 +43,14 @@ namnet frågas efter, båda har HP och startvärdena syns. För stort för ett p
 #### Krav: ett val varje tur
 <!-- id: task-1793100000004-4 -->
 spelaren väljer varje tur, minst två alternativ som du hittar på. Kraschsäkert: katt ger en ny fråga. Dela upp det
+<!-- priority: high -->
+
+#### Krav: kampen
+<!-- id: task-1793100000003-3 -->
+båda slår med slumpad skada tills någon har noll HP, i en while med and. En besegrad slår inte tillbaka. Vinnaren skrivs ut. Dela upp det
+<!-- priority: high -->
+
+#### skapa en meny
+<!-- id: task-1795686663432-48 -->
+alternativ för spelaren att kunna tex avsluta
 <!-- priority: high -->

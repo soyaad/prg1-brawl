@@ -25,7 +25,7 @@ while True:
     if val == "1":
 
         if antal_spel >= 20:
-            print("Du har redan spelat 20 matcher! Du kan inte spela fler.")
+            print("Du har redan spelat 20 matcher. Du får inte spela fler >:(")
             continue
 
         spelare_hp = 100

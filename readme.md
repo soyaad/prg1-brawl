@@ -112,23 +112,24 @@ gjorde.
 
 ## Vad programmet gör
 
-Två meningar.
+programmet är en loop där spelaren möter fienden. När någon av spelaren eller fienden dör avslutar spelet och användaren får välja att spela en ny runda, kolla poöng eller avsluta. snvändaren får max spela 20 rundor innan den måste starta om på nytt.
 
 ## Mönster jag använde
 
 Ett mönster från Mönsterkortet per rad, och raden eller variabeln där det sitter.
+jag använde mig av "Tills-mönster" då det visade en tydlig loop och var en bra start att kunna börja arbetet. Jag använde mig av meny-mönstert också så att användaren får val alternativ.
 
 ## Mina egna idéer
 
-Vilka kort hittade du på själv, och varför just de?
+endings, olika slut om spelaren eller fienden vann. meny, olika val alternativ för om användaren vill avsluta
 
 ## AI jag använde
 
-Prompten, vad du fick och vad du ändrade. Använde du ingen AI, skriv det.
+jag frågade ai hur ett fel skapades efter jag hade försökt många gånger, Ai gav mig en stegvis lösning så jag förstod problemet.
 
 ## Det som var svårast
 
-Vilket kort tog längst tid, och hur löste du det?
+meny kortet, då det blev krongel på hur 
 
 ## Om jag hade mer tid
 
