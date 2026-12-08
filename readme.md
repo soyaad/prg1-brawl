@@ -129,11 +129,11 @@ jag frågade ai hur ett fel skapades efter jag hade försökt många gånger, Ai
 
 ## Det som var svårast
 
-meny kortet, då det blev krongel på hur 
+meny kortet, då det blev krongel på hur jag skulle få användaren att kuna välja vad den ville gör och att den skulle behålla sina poäng
 
 ## Om jag hade mer tid
 
-Minst en sak du skulle vilja förbättra.
+Minst en sak du skulle vilja förbättra. gör programmet krash säkert?
 
 ## Varför `while` och inte `for` i kampen?
 
