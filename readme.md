@@ -133,8 +133,8 @@ meny kortet, då det blev krongel på hur jag skulle få användaren att kuna v�
 
 ## Om jag hade mer tid
 
-Minst en sak du skulle vilja förbättra. gör programmet krash säkert?
+kanske utöka spelet med mer endings och mer story.
 
 ## Varför `while` och inte `for` i kampen?
 
-Vad är det i _problemet_, inte i koden, som avgör valet?
+for använder vi gånger när vi vet hur många rundor loopen ska gå medans i while använder vi när vi inte har ett satt antal rundor.
