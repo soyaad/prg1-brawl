@@ -8,11 +8,16 @@
 
 ## In Progress
 
-#### Planera och skriv dina kort
-<!-- id: task-1793100000001-1 -->
-planering.md: ditt spel, planen och dina kort. Lägg in korten här. Visa läraren innan du skriver kod
-<!-- priority: critical -->
-<!-- source: planering.md:1 -->
+## Done
+
+#### Forka repot
+<!-- id: task-1793100000000-0 -->
+forka och klona repot, öppna det i VS Code
+
+#### Krav: en for med ett syfte
+<!-- id: task-1793100000005-5 -->
+se exemplen i readme.md, eller hitta på ett eget syfte
+<!-- priority: high -->
 
 #### Krav: readme och faserna
 <!-- id: task-1793100000006-6 -->
@@ -20,22 +25,16 @@ rubrikerna längst ner i readme.md. faser.md fylls i längs vägen och blir klar
 <!-- priority: high -->
 <!-- source: faser.md:1 -->
 
-#### Krav: en for med ett syfte
-<!-- id: task-1793100000005-5 -->
-se exemplen i readme.md, eller hitta på ett eget syfte
-<!-- priority: high -->
-
-## Done
-
-#### Forka repot
-<!-- id: task-1793100000000-0 -->
-forka och klona repot, öppna det i VS Code
-
 #### Krav: spelet börjar
 <!-- id: task-1793100000002-2 -->
 namnet frågas efter, båda har HP och startvärdena syns. För stort för ett pass, dela upp det i dina egna kort
 <!-- priority: high -->
 <!-- source: main.py:1 -->
+
+#### dubbel checka
+<!-- id: task-1797499508566-27 -->
+kolla om det behövs något mer eller om något inte fungerar
+<!-- priority: critical -->
 
 #### endings
 <!-- id: task-1795515639534-105 -->
@@ -54,3 +53,9 @@ båda slår med slumpad skada tills någon har noll HP, i en while med and. En b
 <!-- id: task-1795686663432-48 -->
 alternativ för spelaren att kunna tex avsluta
 <!-- priority: high -->
+
+#### Planera och skriv dina kort
+<!-- id: task-1793100000001-1 -->
+planering.md: ditt spel, planen och dina kort. Lägg in korten här. Visa läraren innan du skriver kod
+<!-- priority: critical -->
+<!-- source: planering.md:1 -->
