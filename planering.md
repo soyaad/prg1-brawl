@@ -48,7 +48,5 @@ commitmeddelande. Exempel:
 "Gör kampen" är inget kort, det är fem. Vet du inte hur du ska dela upp kampen, titta på stegen på
 kurswebben och gör dem till dina kort.
 
-Skriv listan här och skapa korten efteråt, eller direkt som kort.
 
-- a
-- b
+- 
